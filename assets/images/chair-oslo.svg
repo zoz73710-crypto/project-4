@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 690" width="800" height="690">
+<defs><filter id="b" x="-30%" y="-300%" width="160%" height="700%"><feGaussianBlur stdDeviation="10"/></filter></defs>
+<rect width="800" height="690" fill="#F3EFE7"/><rect y="500" width="800" height="190" fill="#D9CBB5"/><rect y="496" width="800" height="6" fill="#282724" opacity=".12"/><ellipse cx="400" cy="560" rx="270" ry="22" fill="#282724" opacity=".18" filter="url(#b)"/>
+<rect x="300" y="170" width="16" height="390" rx="6" fill="#282724"/><rect x="484" y="170" width="16" height="390" rx="6" fill="#282724"/><rect x="316" y="190" width="168" height="150" rx="14" fill="#B96F50"/><rect x="334" y="210" width="132" height="110" rx="8" fill="#F3EFE7" opacity=".15"/><rect x="280" y="360" width="240" height="38" rx="12" fill="#B96F50"/><rect x="280" y="380" width="240" height="18" rx="9" fill="#282724" opacity="0.25"/><rect x="288" y="398" width="16" height="162" rx="6" fill="#282724"/><rect x="496" y="398" width="16" height="162" rx="6" fill="#282724"/><rect x="304" y="450" width="192" height="10" fill="#282724" opacity=".6"/>
+</svg>

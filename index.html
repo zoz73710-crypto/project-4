@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FORMA - Modern Furniture &amp; Interior</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER (shared by all pages) ===== -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#home" class="logo-link"><img src="assets/images/logo.svg" alt="FORMA Modern Furniture" class="logo"></a>
+
+      <!-- shown when nobody is logged in -->
+      <nav class="nav-guest" id="navGuest">
+        <a href="#login" class="btn btn-outline">Login</a>
+        <a href="#register" class="btn btn-solid">Register</a>
+      </nav>
+
+      <!-- shown after login -->
+      <nav class="nav-user" id="navUser">
+        <span class="hello" id="helloText">Hello</span>
+        <button type="button" class="cart-btn" id="cartBtn" aria-label="Open cart">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 10.2a1 1 0 00.98.8h8.9a1 1 0 00.98-.78L20 8H6"/><circle cx="9" cy="19.5" r="1.5"/><circle cx="17" cy="19.5" r="1.5"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button type="button" class="btn btn-outline" id="logoutBtn">Logout</button>
+      </nav>
+
+      <!-- small cart preview -->
+      <div class="cart-dropdown" id="cartDropdown"></div>
+    </div>
+  </header>
+
+  <!-- ===== HOME PAGE ===== -->
+  <main class="page" id="page-home">
+    <div class="container">
+      <div class="search-row">
+        <select id="searchType" class="form-control">
+          <option value="name">Search by Product Name</option>
+          <option value="category">Search by Category</option>
+        </select>
+        <input type="text" id="searchInput" class="form-control" placeholder="Search...">
+        <button type="button" id="searchBtn" class="btn btn-solid">Search</button>
+      </div>
+      <div class="products-grid" id="productsGrid"></div>
+    </div>
+  </main>
+
+  <!-- ===== LOGIN PAGE ===== -->
+  <main class="page" id="page-login">
+    <div class="container">
+      <form class="form-box" id="loginForm" novalidate>
+        <div class="form-group">
+          <label for="loginEmail">Email</label>
+          <input type="email" id="loginEmail" class="form-control" placeholder="Enter email">
+        </div>
+        <div class="form-group">
+          <label for="loginPassword">Password</label>
+          <input type="password" id="loginPassword" class="form-control" placeholder="Enter password">
+        </div>
+        <div class="form-check">
+          <input type="checkbox" id="rememberMe">
+          <label for="rememberMe">Remember Me</label>
+        </div>
+        <button type="submit" class="btn btn-solid">Login</button>
+        <p class="form-message" id="loginMessage"></p>
+        <p class="form-link">Don't have an account? <a href="#register">Register</a></p>
+      </form>
+    </div>
+  </main>
+
+  <!-- ===== REGISTER PAGE ===== -->
+  <main class="page" id="page-register">
+    <div class="container">
+      <form class="form-box" id="registerForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="firstName">First Name</label>
+            <input type="text" id="firstName" class="form-control" placeholder="Enter first name">
+          </div>
+          <div class="form-group">
+            <label for="lastName">Last Name</label>
+            <input type="text" id="lastName" class="form-control" placeholder="Enter last name">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="regEmail">Email</label>
+          <input type="email" id="regEmail" class="form-control" placeholder="Enter email">
+        </div>
+        <div class="form-group">
+          <label for="regPassword">Password</label>
+          <input type="password" id="regPassword" class="form-control" placeholder="Enter password">
+        </div>
+        <button type="submit" class="btn btn-solid">Register</button>
+        <p class="form-message" id="registerMessage"></p>
+        <p class="form-link">Have an account? <a href="#login">Login</a></p>
+      </form>
+    </div>
+  </main>
+
+  <!-- ===== CART PAGE (cart items + favorites) ===== -->
+  <main class="page" id="page-cart">
+    <div class="container">
+      <div class="cart-grid" id="cartItems"></div>
+      <h3 class="total-price" id="totalPrice">Total Price: $0.00</h3>
+      <hr class="divider">
+      <h3 class="section-title"><span>Favorite Items</span></h3>
+      <div class="fav-grid" id="favItems"></div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

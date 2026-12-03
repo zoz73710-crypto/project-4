@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 90" width="270" height="90">
+<g fill="none" stroke="#282724" stroke-width="5" stroke-linecap="butt" stroke-linejoin="miter">
+<path d="M46 8 L10 8 L10 62 M10 33 L40 33"/><path d="M116 62 L116 8 L140 8 Q154 8 154 21 Q154 34 140 34 L116 34 M138 34 L156 62"/><path d="M166 62 L166 8 L189 42 L212 8 L212 62"/><path d="M222 62 L243 8 L264 62 M230 44 L256 44"/></g>
+<ellipse cx="82" cy="35" rx="21" ry="27" fill="none" stroke="#B96F50" stroke-width="5"/>
+<text x="136" y="86" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="7.5" fill="#282724">MODERN FURNITURE</text>
+</svg>
